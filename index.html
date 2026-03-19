@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Connect | Friendly Global Community</title>
+    
+    <!-- Modern Swiss/Brutalist Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <!-- Three.js & Vanta.js for 3D Background Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.dots.min.js"></script>
+</head>
+<body>
+
+    <!-- 3D Interactive Background Layer -->
+    <div id="vanta-bg" class="vanta-bg"></div>
+    
+    <!-- Architectural Grid Overlay Pattern -->
+    <div class="grid-overlay"></div>
+
+    <nav class="navbar section-pad">
+        <div class="nav-left">
+            <a href="#" class="logo">DESIGN CONNECT.</a>
+        </div>
+        <div class="nav-right">
+            <a href="#features" class="nav-link">FEATURES</a>
+            <a href="#events" class="nav-link">EVENTS</a>
+            <a href="#jobs" class="nav-link">JOBS</a>
+            <a href="#" class="btn btn-invert">JOIN NOW <i class="ri-arrow-right-up-line"></i></a>
+        </div>
+    </nav>
+
+    <header class="hero section-pad" id="home">
+        <div class="hero-content">
+            <div class="tagline stagger-text">WELCOME TO DESIGN CONNECT</div>
+            <h1 class="hero-title">
+                <span class="stagger-text">CONNECT.</span>
+                <span class="stagger-text font-outline">COLLABORATE.</span>
+                <span class="stagger-text">CREATE.</span>
+            </h1>
+            <p class="hero-desc stagger-text">Join a friendly global community of designers. Discover local meetups, learn new skills in workshops, and find your dream design job.</p>
+            
+            <div class="hero-actions stagger-text">
+                <a href="#apply" class="btn btn-primary btn-huge hover-trigger">BECOME A MEMBER</a>
+            </div>
+            
+            <div class="hero-stats stagger-text">
+                <div class="stat-box">
+                    <h3 class="counter" data-target="50000">0</h3>
+                    <p>HAPPY DESIGNERS</p>
+                </div>
+                <div class="stat-box">
+                    <h3 class="counter" data-target="250">0</h3>
+                    <p>CITIES WORLDWIDE</p>
+                </div>
+                <div class="stat-box">
+                    <h3 class="counter" data-target="1500">0</h3>
+                    <p>JOB OPENINGS</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="ticker-marquee">
+        <div class="ticker-track">
+            <span>UI/UX DESIGN</span> <i class="ri-star-s-fill"></i>
+            <span class="outline-text">WEB DESIGN</span> <i class="ri-star-s-fill"></i>
+            <span>PRODUCT DESIGN</span> <i class="ri-star-s-fill"></i>
+            <span class="outline-text">GRAPHIC DESIGN</span> <i class="ri-star-s-fill"></i>
+            <span>LOGO DESIGN</span> <i class="ri-star-s-fill"></i>
+            <span class="outline-text">UI/UX DESIGN</span> <i class="ri-star-s-fill"></i>
+            <span>WEB DESIGN</span> <i class="ri-star-s-fill"></i>
+        </div>
+    </div>
+
+    <section class="section-pad features" id="features">
+        <div class="title-wrap">
+            <h2 class="section-title fade-up">01 // WHAT WE OFFER</h2>
+        </div>
+        
+        <div class="brutal-grid">
+            <div class="grid-card col-2 fade-up">
+                <div class="card-head">
+                    <i class="ri-globe-line"></i>
+                    <span>GLOBAL COMMUNITY</span>
+                </div>
+                <h3>LOCAL MEETUPS</h3>
+                <p>Connect with designers near you. We organize friendly meetups in over 250 cities around the world so you can make real friends in the industry.</p>
+            </div>
+            
+            <div class="grid-card bg-accent fade-up">
+                <div class="card-head">
+                    <i class="ri-macbook-line"></i>
+                    <span>LEARNING</span>
+                </div>
+                <h3>LIVE WORKSHOPS</h3>
+                <p>Learn new tools and techniques from experienced design professionals online.</p>
+            </div>
+
+            <div class="grid-card fade-up">
+                <div class="card-head">
+                    <i class="ri-sword-line"></i>
+                    <span>FUN CHALLENGES</span>
+                </div>
+                <h3>DESIGN CONTESTS</h3>
+                <p>Join our fun weekly challenges to practice your skills and win amazing prizes.</p>
+            </div>
+            
+            <div class="grid-card col-2 fade-up p-0">
+                <div class="image-block">
+                    <div class="overlay-text">WORK TOGETHER & GROW</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-pad events-section" id="events">
+        <div class="title-wrap flex-between fade-up">
+            <h2 class="section-title">02 // UPCOMING EVENTS</h2>
+            <a href="#" class="btn btn-invert">SEE ALL EVENTS</a>
+        </div>
+        
+        <div class="event-rows">
+            <a href="#" class="event-row hover-trigger fade-up">
+                <div class="e-date">
+                    <span class="month">OCT</span>
+                    <span class="day">14</span>
+                </div>
+                <div class="e-name">
+                    <h3>UI & UX DESIGN MASTERCLASS</h3>
+                    <p>ONLINE LEARNING EVENT</p>
+                </div>
+                <div class="e-loc">
+                    <p>ONLINE</p>
+                </div>
+                <div class="e-arrow"><i class="ri-arrow-right-up-line"></i></div>
+            </a>
+            
+            <a href="#" class="event-row hover-trigger fade-up">
+                <div class="e-date">
+                    <span class="month">NOV</span>
+                    <span class="day">02</span>
+                </div>
+                <div class="e-name">
+                    <h3>LOCAL DESIGNERS MEETUP</h3>
+                    <p>IN-PERSON NETWORKING</p>
+                </div>
+                <div class="e-loc">
+                    <p>NEW YORK CITY</p>
+                </div>
+                <div class="e-arrow"><i class="ri-arrow-right-up-line"></i></div>
+            </a>
+            
+            <a href="#" class="event-row hover-trigger fade-up">
+                <div class="e-date">
+                    <span class="month">DEC</span>
+                    <span class="day">15</span>
+                </div>
+                <div class="e-name">
+                    <h3>ANNUAL DESIGN CONTEST</h3>
+                    <p>CREATE A MOBILE APP AND WIN PRIZES</p>
+                </div>
+                <div class="e-loc">
+                    <p>GLOBAL</p>
+                </div>
+                <div class="e-arrow"><i class="ri-arrow-right-up-line"></i></div>
+            </a>
+        </div>
+    </section>
+
+    <section class="section-pad" id="jobs">
+        <div class="title-wrap fade-up">
+            <h2 class="section-title">03 // JOB BOARD</h2>
+        </div>
+        
+        <div class="brutal-grid jobs-grid">
+            <div class="job-card fade-up">
+                <div class="j-top">
+                    <span class="j-company">FIGMA</span>
+                    <span class="j-tag">SAN FRANCISCO</span>
+                </div>
+                <h3>SENIOR UX DESIGNER</h3>
+                <div class="j-bot">
+                    <span class="j-salary">FULL-TIME</span>
+                    <button class="btn btn-primary btn-sm hover-trigger">APPLY NOW</button>
+                </div>
+            </div>
+            
+            <div class="job-card fade-up">
+                <div class="j-top">
+                    <span class="j-company">AIRBNB</span>
+                    <span class="j-tag">LONDON</span>
+                </div>
+                <h3>PRODUCT DESIGNER</h3>
+                <div class="j-bot">
+                    <span class="j-salary">FULL-TIME</span>
+                    <button class="btn btn-primary btn-sm hover-trigger">APPLY NOW</button>
+                </div>
+            </div>
+            
+            <div class="job-card fade-up">
+                <div class="j-top">
+                    <span class="j-company">NETFLIX</span>
+                    <span class="j-tag">NEW YORK</span>
+                </div>
+                <h3>GRAPHIC DESIGNER</h3>
+                <div class="j-bot">
+                    <span class="j-salary">PART-TIME</span>
+                    <button class="btn btn-primary btn-sm hover-trigger">APPLY NOW</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer section-pad">
+        <div class="footer-cta fade-up">
+            <h2 class="massive-type">READY TO GROW<br>YOUR CAREER?</h2>
+            <a href="#" class="btn btn-invert btn-huge hover-trigger">JOIN OUR COMMUNITY <i class="ri-arrow-right-up-line"></i></a>
+        </div>
+        
+        <div class="footer-base">
+            <p>© 2026 DESIGN CONNECT. ALL RIGHTS RESERVED.</p>
+            <div class="f-links">
+                <a href="#">TWITTER (X)</a>
+                <a href="#">INSTAGRAM</a>
+                <a href="#">LINKEDIN</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts: Utilities & GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
